@@ -1,0 +1,3 @@
+{"name":"saffron-table","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.js","preview":"vite preview"},
+"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1"},
+"devDependencies":{"vite":"^6.0.0","@vitejs/plugin-react":"^4.3.4","tailwindcss":"^4.0.0","@tailwindcss/vite":"^4.0.0"}}
