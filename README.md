@@ -3,16 +3,18 @@
 A one-page restaurant website for a sample business in Gujranwala, built with React and Tailwind CSS. It is designed for customers ordering from small phones on slow 3G connections.
 
 ## Features
+- **Family deals, price sorting and repeat last order.**
+- **Order sheet:** the order opens over the menu from the bottom bar, on all screen sizes.
+- **Dish artwork:** add `photo` to a dish in `src/data.js` (file in `public/`) to show a real photo.
 - **Hero:** restaurant name, headline, opening hours and a link to the menu.
-- **Menu:** 10 dishes with short descriptions and prices in rupees, written as real text rather than an image.
-- **Filter:** All, Desi, BBQ and Drinks buttons that update the list without reloading.
+- **Menu:** 10 dishes and 2 deals with short descriptions and prices in rupees, written as real text rather than an image.
+- **Filter:** All, Deals, Desi, BBQ and Drinks buttons that update the list without reloading.
 - **Order builder:** add or remove dishes, see the total, choose delivery or pickup, add a note and send it all as one WhatsApp message.
 - **Search:** find dishes by name or description.
 - **Saved order:** dish quantities stay on the device after a reload. Name and address are not saved.
 - **Open or closed label:** based on Pakistan time. Change the hour rule in `App.jsx` with the timings.
 - **Popular tags:** edit `POPULAR` in `src/data.js`.
 - **Timings and location:** hours, address, Google Maps link and click-to-call.
-- **WhatsApp ordering:** on phones and tablets a bottom bar leads to the order section; on desktop the order panel sits beside the menu.
 
 ## Tech stack
 | Tool | Purpose |
